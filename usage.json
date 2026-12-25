@@ -1,9 +1,9 @@
 {
   "muse": {
-    "used_pct": 0,
-    "left_pct": 100,
+    "used_pct": 5,
+    "left_pct": 95,
     "reset": "2027-01-01T16:10:00+09:00"
   },
   "chatgpt": null,
-  "updated_at": "2026-12-25T16:11:59+09:00"
+  "updated_at": "2026-12-26T07:30:45+09:00"
 }
